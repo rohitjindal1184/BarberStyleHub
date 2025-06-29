@@ -45,13 +45,15 @@ const businessHours = [
 
 export default function BusinessHours() {
   return (
-    <section id="hours" className="py-20 bg-gradient-to-br from-primary to-dark">
+    <section id="hours" className="py-20 bg-dark">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-display text-4xl md:text-5xl font-bold text-white mb-6">
             Business Hours
           </h2>
-          <p className="text-xl text-gray-200">Visit us during our convenient operating hours</p>
+          <p className="text-xl text-gray-200">
+            Visit us during our convenient operating hours
+          </p>
         </div>
 
         {/* Desktop Hours Grid */}
@@ -122,7 +124,8 @@ export default function BusinessHours() {
           <div className="bg-white bg-opacity-10 backdrop-blur-sm rounded-xl p-6 text-white border border-white border-opacity-20 inline-block">
             <p className="text-lg font-semibold mb-2">Appointment Only</p>
             <p className="text-sm text-gray-300">
-              Sunday, Monday, Wednesday, Thursday, Friday, Saturday (10:00 am - 7:00 pm)
+              Sunday, Monday, Wednesday, Thursday, Friday, Saturday (10:00 am -
+              7:00 pm)
             </p>
             <p className="text-sm text-gray-300 mt-2">
               Due to safety reasons, We have a separate space for kids Mundan.

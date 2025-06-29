@@ -26,15 +26,17 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Contact Information */}
           <div className="space-y-8">
-            <Card className="bg-gradient-to-r from-primary to-dark text-white">
+            <Card className="bg-dark">
               <CardContent className="p-8">
-                <h3 className="font-display text-2xl font-semibold mb-6">Get In Touch</h3>
+                <h3 className="text-gray-200 font-display text-2xl font-semibold mb-6">
+                  Get In Touch
+                </h3>
 
                 <div className="space-y-6">
                   <div className="flex items-start space-x-4">
                     <MapPin className="text-secondary text-xl mt-1" />
                     <div>
-                      <h4 className="font-semibold text-lg">Address</h4>
+                      <h4 className="text-gray-200 font-semibold text-lg">Address</h4>
                       <p className="text-gray-200">
                         40792 Fremont Blvd, Fremont
                         <br />
@@ -46,8 +48,10 @@ export default function Contact() {
                   <div className="flex items-start space-x-4">
                     <Phone className="text-secondary text-xl mt-1" />
                     <div>
-                      <h4 className="font-semibold text-lg">Phone</h4>
-                      <p className="text-gray-200">(510) 314-4971 • (510) 819-8653</p>
+                      <h4 className="text-gray-200 font-semibold text-lg">Phone</h4>
+                      <p className="text-gray-200">
+                        (510) 314-4971 • (510) 819-8653
+                      </p>
                       <p className="text-sm text-gray-300">(Call & Text)</p>
                     </div>
                   </div>
@@ -55,7 +59,7 @@ export default function Contact() {
                   <div className="flex items-start space-x-4">
                     <Mail className="text-secondary text-xl mt-1" />
                     <div>
-                      <h4 className="font-semibold text-lg">Email</h4>
+                      <h4 className="text-gray-200 font-semibold text-lg">Email</h4>
                       <a
                         href="mailto:info@fremontbarber.com"
                         className="text-secondary hover:text-yellow-400 transition-colors"
@@ -104,31 +108,19 @@ export default function Contact() {
 
           {/* Map Section */}
           <div className="space-y-6">
-            <Card className="bg-gray-50 shadow-lg h-96">
-              <CardContent className="p-0 h-full">
-                {/* Interactive map placeholder */}
-                <div className="w-full h-full bg-gray-200 flex items-center justify-center rounded-lg">
-                  <div className="text-center">
-                    <MapPin className="w-12 h-12 text-primary mb-4 mx-auto" />
-                    <p className="text-gray-600 font-medium">Interactive Map</p>
-                    <p className="text-sm text-gray-500">
-                      40792 Fremont Blvd, Fremont, CA 94538
-                    </p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
             {/* Special Note */}
-            <Card className="bg-accent bg-opacity-10 border border-accent border-opacity-20">
+            <Card className="bg-gray-50 bg-opacity-10 border border-accent border-opacity-20">
               <CardContent className="p-6">
                 <div className="flex items-start space-x-3">
                   <Info className="text-accent text-xl mt-1 flex-shrink-0" />
                   <div>
-                    <h4 className="font-semibold text-accent mb-2">Special Services</h4>
+                    <h4 className="font-semibold text-accent mb-2">
+                      Special Services
+                    </h4>
                     <p className="text-gray-700 text-sm leading-relaxed">
-                      Due to safety reasons, we have a separate space for kids Mundan. Please
-                      call ahead to schedule appointments for children's services.
+                      Due to safety reasons, we have a separate space for kids
+                      Mundan. Please call ahead to schedule appointments for
+                      children's services.
                     </p>
                   </div>
                 </div>
@@ -149,7 +141,10 @@ export default function Contact() {
                 variant="outline"
                 className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 w-full sm:w-auto"
               >
-                <a href="tel:+15103144971" className="inline-flex items-center space-x-3">
+                <a
+                  href="tel:+15103144971"
+                  className="inline-flex items-center space-x-3"
+                >
                   <Phone className="w-5 h-5" />
                   <span>Call Now</span>
                 </a>

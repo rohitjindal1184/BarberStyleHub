@@ -3,7 +3,7 @@ import { useLocation } from "wouter";
 
 export default function Hero() {
   const [, setLocation] = useLocation();
-  
+
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -12,7 +12,10 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="relative h-screen flex items-center justify-center">
+    <section
+      id="home"
+      className="relative h-screen flex items-center justify-center"
+    >
       {/* Modern barber shop interior with clean lines and professional equipment */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
@@ -28,7 +31,8 @@ export default function Hero() {
           Professional Barber Services
         </h1>
         <p className="text-xl md:text-2xl mb-8 text-gray-200 leading-relaxed">
-          Experience the finest cuts and grooming in Fremont. Where tradition meets modern style.
+          Experience the finest cuts and grooming in Fremont. Where tradition
+          meets modern style.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Button
@@ -40,7 +44,7 @@ export default function Hero() {
           <Button
             onClick={() => setLocation("/booking")}
             variant="outline"
-            className="border-2 border-white text-white hover:bg-white hover:text-dark px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300"
+            className="border-2 border-white text-dark hover:bg-white hover:text-dark px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:scale-105"
           >
             Book Appointment
           </Button>
