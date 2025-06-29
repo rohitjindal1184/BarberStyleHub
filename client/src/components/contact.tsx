@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Phone, Mail, User, Play, Info } from "lucide-react";
+import { useLocation } from "wouter";
 
 const professionalTools = [
   "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300",
@@ -9,6 +10,7 @@ const professionalTools = [
 ];
 
 export default function Contact() {
+  const [, setLocation] = useLocation();
   return (
     <section id="contact" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -134,14 +136,22 @@ export default function Contact() {
             </Card>
 
             {/* Call to Action */}
-            <div className="text-center">
+            <div className="text-center space-y-4">
+              <Button
+                onClick={() => setLocation("/booking")}
+                className="bg-secondary hover:bg-yellow-500 text-dark px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg w-full sm:w-auto"
+              >
+                Book Online Now
+              </Button>
+              <div className="text-sm text-gray-600">or</div>
               <Button
                 asChild
-                className="bg-secondary hover:bg-yellow-500 text-dark px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
+                variant="outline"
+                className="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300 w-full sm:w-auto"
               >
                 <a href="tel:+15103144971" className="inline-flex items-center space-x-3">
                   <Phone className="w-5 h-5" />
-                  <span>Call Now to Book</span>
+                  <span>Call Now</span>
                 </a>
               </Button>
             </div>

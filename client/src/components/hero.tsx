@@ -1,6 +1,9 @@
 import { Button } from "@/components/ui/button";
+import { useLocation } from "wouter";
 
 export default function Hero() {
+  const [, setLocation] = useLocation();
+  
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -35,7 +38,7 @@ export default function Hero() {
             View Our Services
           </Button>
           <Button
-            onClick={() => scrollToSection("contact")}
+            onClick={() => setLocation("/booking")}
             variant="outline"
             className="border-2 border-white text-white hover:bg-white hover:text-dark px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300"
           >
