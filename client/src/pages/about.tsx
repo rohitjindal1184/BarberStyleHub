@@ -66,7 +66,7 @@ export default function About() {
       </div>
 
       {/* Hero Section */}
-      <section className="py-16 bg-gradient-to-br from-primary to-dark text-white">
+      <section className="py-16 bg-primary text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="font-display text-4xl md:text-6xl font-bold mb-6">
             Our Story
@@ -127,40 +127,10 @@ export default function About() {
             </div>
           </div>
 
-          {/* Achievements */}
-          <div className="mb-20">
-            <div className="text-center mb-12">
-              <h2 className="font-display text-3xl md:text-4xl font-bold text-primary mb-4">
-                Our Excellence
-              </h2>
-              <p className="text-xl text-gray-600">
-                What sets us apart in the barbering industry
-              </p>
-            </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {achievements.map((achievement, index) => (
-                <Card key={index} className="text-center hover:shadow-lg transition-shadow duration-300">
-                  <CardContent className="p-8">
-                    <div className="w-16 h-16 bg-primary bg-opacity-10 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <achievement.icon className="w-8 h-8 text-primary" />
-                    </div>
-                    <h3 className="font-display text-xl font-semibold text-primary mb-3">
-                      {achievement.title}
-                    </h3>
-                    <p className="text-gray-600">
-                      {achievement.description}
-                    </p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-
           {/* Business Information */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Information */}
-            <Card className="bg-gradient-to-r from-primary to-dark text-white">
+            <Card className="bg-primary">
               <CardContent className="p-8">
                 <h3 className="font-display text-2xl font-semibold mb-6">Visit Our Shop</h3>
                 
@@ -168,7 +138,7 @@ export default function About() {
                   <div className="flex items-start space-x-4">
                     <MapPin className="text-secondary text-xl mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-lg">Address</h4>
+                      <h4 className="font-semibold text-lg text-white">Address</h4>
                       <p className="text-gray-200">
                         40792 Fremont Blvd, Fremont<br />
                         California 94538
@@ -179,7 +149,7 @@ export default function About() {
                   <div className="flex items-start space-x-4">
                     <Phone className="text-secondary text-xl mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-lg">Phone</h4>
+                      <h4 className="font-semibold text-lg text-white">Phone</h4>
                       <p className="text-gray-200">(510) 314-4971 • (510) 513-9553</p>
                       <p className="text-sm text-gray-300">(Call & Text)</p>
                     </div>
@@ -188,7 +158,7 @@ export default function About() {
                   <div className="flex items-start space-x-4">
                     <Mail className="text-secondary text-xl mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-lg">Email</h4>
+                      <h4 className="font-semibold text-lg text-white">Email</h4>
                       <a
                         href="mailto:info@fremontbarber.com"
                         className="text-secondary hover:text-yellow-400 transition-colors"
@@ -201,12 +171,12 @@ export default function About() {
                   <div className="flex items-start space-x-4">
                     <Clock className="text-secondary text-xl mt-1 flex-shrink-0" />
                     <div>
-                      <h4 className="font-semibold text-lg">Business Hours</h4>
+                      <h4 className="font-semibold text-lg text-white">Business Hours</h4>
                       <div className="text-gray-200 text-sm">
                         <p>Sunday, Monday, Wednesday - Saturday</p>
                         <p>(10:00 am - 7:00 pm)</p>
                         <p className="mt-2">Tuesday: Closed</p>
-                        <p className="text-xs text-gray-300 mt-2">
+                        <p className="text-lg text-white mt-2">
                           Due to safety reasons, we have a separate space for kids Mundan.
                         </p>
                       </div>
