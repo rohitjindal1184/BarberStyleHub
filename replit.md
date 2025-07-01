@@ -130,6 +130,7 @@ This is a modern, responsive website for Ajeet Mundan Barber Shop in Fremont, Ca
 Changelog:
 - June 29, 2025. Initial setup - Created modernized barber shop website with professional styling
 - June 29, 2025. Added booking functionality - Integrated Appointy booking system with dedicated page
+- June 30, 2025. Created About Us page - Added comprehensive owner biography and business story
 ```
 
 ## User Preferences
