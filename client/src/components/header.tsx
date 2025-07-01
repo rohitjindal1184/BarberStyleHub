@@ -2,10 +2,12 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Scissors } from "lucide-react";
+import { useLocation } from "wouter";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [, setLocation] = useLocation();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,20 +18,28 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-      setIsMobileMenuOpen(false);
+  const handleNavigation = (item: typeof navItems[0]) => {
+    if (item.isPage) {
+      setLocation(`/${item.id}`);
+    } else {
+      // Navigate to home first, then scroll to section
+      setLocation("/");
+      setTimeout(() => {
+        const element = document.getElementById(item.id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
     }
+    setIsMobileMenuOpen(false);
   };
 
   const navItems = [
-    { label: "HOME", id: "home" },
-    { label: "ABOUT US", id: "about" },
-    { label: "SERVICES", id: "services" },
-    { label: "HOURS", id: "hours" },
-    { label: "CONTACT", id: "contact" },
+    { label: "HOME", id: "home", isPage: false },
+    { label: "ABOUT US", id: "about", isPage: true },
+    { label: "SERVICES", id: "services", isPage: false },
+    { label: "HOURS", id: "hours", isPage: false },
+    { label: "CONTACT", id: "contact", isPage: false },
   ];
 
   return (
@@ -58,7 +68,7 @@ export default function Header() {
             {navItems.map((item) => (
               <button
                 key={item.id}
-                onClick={() => scrollToSection(item.id)}
+                onClick={() => handleNavigation(item)}
                 className="text-gray-700 hover:text-primary transition-colors duration-300 font-medium"
               >
                 {item.label}
@@ -78,7 +88,7 @@ export default function Header() {
                 {navItems.map((item) => (
                   <button
                     key={item.id}
-                    onClick={() => scrollToSection(item.id)}
+                    onClick={() => handleNavigation(item)}
                     className="text-left text-gray-700 hover:text-primary transition-colors duration-300 font-medium py-3 text-lg"
                   >
                     {item.label}

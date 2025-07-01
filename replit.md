@@ -48,6 +48,7 @@ This is a modern, responsive website for Ajeet Mundan Barber Shop in Fremont, Ca
 3. **Routing System**
    - Single-page application with client-side routing
    - Home page as primary route
+   - About Us page with owner biography and business story
    - Dedicated booking page with Appointy integration
    - 404 error handling
 
